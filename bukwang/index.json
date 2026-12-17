@@ -1,6 +1,15 @@
 {
  "format": 1,
  "name": "bukwang",
- "updated": "2026-12-14T18:50:00",
- "patches": []
+ "updated": "2026-12-17T23:32:27",
+ "patches": [
+  {
+   "seq": 1,
+   "file": "bukwang-0001-f195a5d7.megapatch",
+   "sha256": "6dc42a799b4a07cc8fd8667857a36c1d603a97c5c1f21fa55e4fbc668230a587",
+   "size": 884073,
+   "title": "거래처·전표 화면 개선, 문서 보내기(PDF·엑셀·메일), 왼쪽 메뉴 옮기기·잠금",
+   "made": "2026-12-17T23:28:34"
+  }
+ ]
 }
