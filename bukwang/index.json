@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "bukwang",
- "updated": "2026-12-24T07:22:18",
+ "updated": "2026-12-24T07:44:41",
  "patches": [
   {
    "seq": 1,
@@ -26,6 +26,14 @@
    "size": 1464840,
    "title": "Claude 연결(MCP)·다른 PC 연결, 전표·재고·계산서 고침 모음",
    "made": "2026-12-24T07:16:17"
+  },
+  {
+   "seq": 4,
+   "file": "bukwang-0004-91a85502.megapatch",
+   "sha256": "657ff164ea380f9e7675d955b75d74228b3d117eb0b137ba289b53f95d61d633",
+   "size": 22018,
+   "title": "Claude 앱만 있는 PC 도 AI 연결 명령이 되게",
+   "made": "2026-12-24T07:42:44"
   }
  ]
 }
