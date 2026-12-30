@@ -1,0 +1,15 @@
+{
+ "format": 1,
+ "name": "yecheon",
+ "updated": "2026-12-30T06:41:37",
+ "patches": [
+  {
+   "seq": 1,
+   "file": "yecheon-0001-ed3c5959.megapatch",
+   "sha256": "6b8616840c00ce7a049645787f5d4f0717258f503044575d7e4ce02b6c311044",
+   "size": 181931,
+   "title": "초성 검색 고침 · 전표 단추 왼쪽부터",
+   "made": "2026-12-30T06:31:51"
+  }
+ ]
+}
